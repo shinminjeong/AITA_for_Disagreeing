@@ -27,12 +27,32 @@ The model returns a score and rationale for the certainty expressed in the comme
 
 Agreement among the four authors was Krippendorff’s α = .69. Agreement between individual authors and the majority vote ranged from α = .75 to .85. Across the ten test splits, the selected model’s mean agreement with the majority vote was α = .811 (SD .042), and its mean Spearman correlation was ρ = .825 (SD .034).
 
-[Digital appendix](../README.md)
 
-## Results and Statistical Analysis
+## Figures and Statistical Analysis
 
 ### Figure 6: Certainty across discussion stages in AITA
 
-[View Figure 6](../figures/fig3_certainty.pdf)
+![Figure 6: AITA certainty across discussion stages](images/fig3_certainty.png)
 
-This figure shows mean expressed certainty across ten stages of the first-day discussion. Stage-level confidence intervals use 2,000 whole-post resamples; post fixed-effects trend intervals use 20,000 whole-post resamples.
+**Sample and analysis.** High-agreement AITA posts. First-day comments in each post are divided into ten chronological stages. We average certainty within each post and stage, then average across posts with equal post weight. Separate post fixed-effects regressions estimate trends for majority, blaming minority, and defending minority comments. Each group includes only posts with valid certainty annotations in all ten stages; the posts contributing to each group can differ.
+
+**Statistical methods.** The stage-level bands are pointwise 95% confidence intervals from 2,000 whole-post sequence bootstrap resamples. The slope whiskers are 95% percentile intervals from 20,000 whole-post resamples. Two-sided slope tests use post-cluster standard errors with degrees of freedom equal to the number of posts minus one. Holm correction covers the six slopes across AITA and AITAH. The displayed confidence intervals are unadjusted. These tests assess each group's trend, not differences between groups.
+
+### Appendix Figure 12: Certainty across discussion stages in AITAH
+
+![Appendix Figure 12: AITAH certainty across discussion stages](images/aitah_certainty_progress_post_fe.png)
+
+**Sample and analysis.** High-agreement AITAH posts, using the same first-day, ten-stage, equal-post-weight analysis as Figure 6. The defending minority trend is based on eight posts.
+
+**Statistical methods.** Stage-level 95% confidence intervals use 2,000 whole-post sequence resamples. Slope 95% confidence intervals use 20,000 whole-post resamples. Two-sided post-cluster slope tests are included in the same six-test Holm correction as Figure 6; no AITAH slope survives that correction.
+
+### Supplementary Figure 20: Full-period certainty distributions
+
+![Supplementary Figure 20: Full-period certainty distributions](images/certainty_distribution_low_high_full_period.png)
+
+**Sample and analysis.** Certainty-annotated minority comments from high- and low-agreement AITA and AITAH posts, across the full discussion period. Posts without eligible annotated minority comments are excluded. The figure compares post-equal certainty distributions and the difference in the proportion of score-4 comments between blaming and defending minorities.
+
+**Statistical methods.** The difference estimates have 95% percentile confidence intervals from 10,000 independent whole-post bootstrap resamples within each community, agreement band, and judgment direction. These are descriptive contrasts; no interaction test is reported.
+
+[Digital appendix](../README.md)
+
