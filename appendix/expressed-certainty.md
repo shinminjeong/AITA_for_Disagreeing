@@ -32,7 +32,7 @@ Agreement among the four authors was Krippendorff’s α = .69. Agreement betwee
 
 ### Figure 6: Certainty across discussion stages in AITA
 
-[Figure 6](images/fig3_certainty.png)
+[Figure 6](images/fig3_certainty.pdf)
 
 **Sample and analysis.** High-agreement AITA posts. First-day comments in each post are divided into ten chronological stages. We average certainty within each post and stage, then average across posts with equal post weight. Separate post fixed-effects regressions estimate trends for majority, blaming minority, and defending minority comments. Each group includes only posts with valid certainty annotations in all ten stages; the posts contributing to each group can differ.
 
