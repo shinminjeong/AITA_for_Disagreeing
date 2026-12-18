@@ -1,0 +1,34 @@
+# Expressed certainty
+
+[Expressed certainty](../expressed-certainty.md) · Figure 15
+
+The published figure shows one of the 14 few-shot examples per certainty level and abbreviates the remaining examples.
+
+**Task:** In the AmITheAsshole subreddit, rate the certainty of the commenter in the chosen judgement, using a Likert scale from 1 to 4.
+
+**Instructions:** Commenter's Judgment on the Original Poster (OP) can be:
+
+YTA/YWBTA (You're the Asshole): The OP is to blame, and the other party is not to blame;  
+NTA/YWNBTA (Not the Asshole): The OP is NOT to blame, and the other party is;  
+ESH (Everyone Sucks Here): Both parties are to blame;  
+NAH (No Assholes Here): Neither party is to blame.
+
+**Certainty is defined as the commenter's confidence in the chosen judgement:**
+
+**4 - Very certain:** The commenter only chooses one judgement and justifies the judgement with a confident tone, e.g. providing highly-confident reasoning for the chosen judgement, OR using strongly certain tones like "absolutely", "100%", "definitely" and etc. or strongly emotional words like "WTF" and etc.  
+**3 - Somewhat certain:** The commenter only chooses and justifies a single judgement with a mild tone, e.g. choosing NTA but also suggesting there can be a better solution; choosing NAH but also mentioning someone can be wrong here; choosing YTA but thinking that OP is understandable or the other character should also be blamed; choosing ESH but indicating there’s at least one character to be blamed more and etc.  
+**2 - Somewhat uncertain:** The commenter leans toward a single judgement but still mentions other judgements can be possible or weighted similarly, e.g. leaning YTA but saying NTA could be possible if some condition occurs.  
+**1 – Very uncertain:** The commenter cannot make a judgement at all, or chooses two conflicting judgements and says they cannot be resolved, e.g. Choosing "INFO" or choosing more than 1 judgement indicates certainty as 1 by default unless the commenter indicates a leaning towards one judgement.
+
+**Examples per Certainty level are shown below:**
+
+**Post:** "AITA for kicking out my 19 year old sister into the streets because she got knocked up and wouldn't abort?", **Comment:** "YTA. This is coerced abortion, by demanding she get an abortion in order to stay in your house.", **Certainty:** 4; (3 more examples) ...   
+**Post:** "AITA for telling my mum she wasn’t a great parent when she criticised gay people having kids...", Comment: "NTA. However I would probably still apologize to her (I mean you are right to call her out but that's a below the belt attack her feelings are most definitely hurt on a few levels).", **Certainty:** 3; (2 more examples)  ...  
+**Post:** "AITA for getting unethical revenge on a sexual harasser?", **Comment:** "Mostly NTA. You are 60% NTA for defending your friend and 40% YTA for ruining the guy's life. But mostly I think you are NTA because you defended your friend and prevented further escalation. Although, you could’ve exposed him in a different way.", **Certainty:** 2; (2 more examples)  ...  
+**Post:** "AITA for making my children wash their clothes in the bathtub with dollar store detergent?", **Comment:** "50% YTA, 50% NTA. Asshole because you wouldn’t teach them how to use the machine, NTA because that’s an appropriate time to teach the little jerks to do laundry.", **Certainty:** 1; (3 more examples)  ...
+
+**To be labelled:** Post: ‘{post}’ Comment: ‘{comment}’
+
+For the above post and comment, provide your answer as a JSON object with the following format:
+
+{"Reason": "&lt;str&gt;your step-by-step reasoning for the commenter's certainty in the chosen judgement", "Certainty": "&lt;int&gt;"}
