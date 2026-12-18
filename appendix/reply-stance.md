@@ -23,7 +23,14 @@ The model assigns one label to the reply’s main response to its parent: suppor
 
 ## Validation
 
-Human reviewers assessed 100 pairs using the four stance labels. Human and model labels agreed on 91% of all pairs. Among the 93 pairs that humans classified as support or challenge, agreement was 94.6%.
+Human reviewers assessed 100 comment–reply pairs using the four stance labels. Overall agreement with model labels was 91%; agreement among the 93 pairs human-labeled support or challenge was 94.6%. Class-wise scores use the human labels as the reference; N is the number of human-labeled pairs in each class.
+
+| Class | N | Precision (%) | Recall (%) | F1 (%) |
+| --- | ---: | ---: | ---: | ---: |
+| Support | 43 | 95.12 | 90.70 | 92.86 |
+| Challenge | 50 | 90.74 | 98.00 | 94.23 |
+| Clarification / information-seeking | 3 | 50.00 | 33.33 | 40.00 |
+| Other | 4 | 66.67 | 50.00 | 57.14 |
 
 ## Figures and Statistical Analysis
 
