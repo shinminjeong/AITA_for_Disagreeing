@@ -28,3 +28,11 @@ The model returns a score and rationale for the certainty expressed in the comme
 Agreement among the four authors was Krippendorff’s α = .69. Agreement between individual authors and the majority vote ranged from α = .75 to .85. Across the ten test splits, the selected model’s mean agreement with the majority vote was α = .811 (SD .042), and its mean Spearman correlation was ρ = .825 (SD .034).
 
 [Digital appendix](../README.md)
+
+## Results and Statistical Analysis
+
+### Figure 6: Certainty across discussion stages in AITA
+
+[View Figure 6](../figures/fig3_certainty.pdf)
+
+This figure shows mean expressed certainty across ten stages of the first-day discussion. Stage-level confidence intervals use 2,000 whole-post resamples; post fixed-effects trend intervals use 20,000 whole-post resamples.
