@@ -25,4 +25,14 @@ The model assigns one label to the reply’s main response to its parent: suppor
 
 Human reviewers assessed 100 pairs using the four stance labels. Human and model labels agreed on 91% of all pairs. Among the 93 pairs that humans classified as support or challenge, agreement was 94.6%.
 
+## Figures and Statistical Analysis
+
+### Figure 5a: Reply stance toward the parent comment
+
+[Figure 5 (panel a)](images/aita_reply_orientation_perspectives.pdf)
+
+**Sample and analysis.** High-agreement AITA comment–reply pairs from the three stratified draws described above. For majority, blaming minority, and defending minority parent comments, the figure reports the percentages of replies labeled support, challenge, or other. The displayed “other” group combines information-seeking and other labels. Each annotated pair receives equal weight. Figure 5b uses a separate sample for moral-reason analysis; its methods are described in [Moral reasons](moral-reasons.md).
+
+**Statistical methods.** Panel a presents descriptive percentages. No hypothesis tests or confidence intervals are reported for these stance proportions. The confidence-interval whiskers in panel b refer to the separate moral-reason analysis.
+
 [Digital appendix](../README.md)
