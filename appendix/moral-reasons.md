@@ -22,6 +22,14 @@ The analysis uses 7,023 eligible direct reply pairs from 100 AITA posts. For eac
 
 Exploratory contrasts use two-sided, centered studentized bootstrap tests with 99,999 resamples of the full 100-post frame. Posts are sampled jointly across cells, preserving within-post dependence. The comparison family contains the three pairwise parent-group contrasts within each of the three reply subsets, plus challenge versus support within each parent group (12 contrasts in total); Holm adjustment is applied to this family. Each contrast compares marginal post-equal means over the respective cells' contributing posts, rather than restricting both cells to shared posts. Resampling uses seed 20261023. These analyses treat the taxonomy, reply stance, and moral-reason labels as fixed and do not propagate classification uncertainty or omitted category assignments.
 
+### Figure 5b: Replies adding moral reasons
+
+[Figure 5](images/aita_reply_orientation_perspectives.png)
+
+Figure 5b compares these post-equal percentages across parent groups, for all replies and separately for support and challenge replies.
+
+**Statistical analysis.** Whiskers show pointwise 95% confidence intervals from 20,000 whole-post bootstrap resamples. Exploratory contrasts use two-sided studentized bootstrap tests (99,999 resamples), with Holm correction across 12 comparisons.
+
 ### Table 5. College fund
 
 Accepting a college fund while a half-sister is excluded. OP accepts college money from grandparents who exclude OP's half-sister, born from their mother's affair, and argues with the parents who had cut off contact with them. Parent certainty (1–4) is scored on the full comment.
