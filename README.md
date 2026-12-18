@@ -16,3 +16,4 @@ Each task page describes its data, process, annotation, and human validation.
 ## Other
 - [Data, measures, and ethics](appendix/data.md)
 - [Reception and community comparisons](appendix/analyses.md)
+- [Dynamic majority/minority classification](appendix/dynamic-majority-minority.md)
