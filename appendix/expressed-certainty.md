@@ -32,7 +32,7 @@ Agreement among the four authors was Krippendorff’s α = .69. Agreement betwee
 
 ### Figure 6: Certainty across discussion stages in AITA
 
-![Figure 6: AITA certainty across discussion stages](images/fig3_certainty.png)
+[Figure 6](images/fig3_certainty.png)
 
 **Sample and analysis.** High-agreement AITA posts. First-day comments in each post are divided into ten chronological stages. We average certainty within each post and stage, then average across posts with equal post weight. Separate post fixed-effects regressions estimate trends for majority, blaming minority, and defending minority comments. Each group includes only posts with valid certainty annotations in all ten stages; the posts contributing to each group can differ.
 
@@ -40,7 +40,7 @@ Agreement among the four authors was Krippendorff’s α = .69. Agreement betwee
 
 ### Appendix Figure 12: Certainty across discussion stages in AITAH
 
-![Appendix Figure 12: AITAH certainty across discussion stages](images/aitah_certainty_progress_post_fe.png)
+[Appendix Figure 12](images/aitah_certainty_progress_post_fe.png)
 
 **Sample and analysis.** High-agreement AITAH posts, using the same first-day, ten-stage, equal-post-weight analysis as Figure 6. The defending minority trend is based on eight posts.
 
@@ -48,7 +48,7 @@ Agreement among the four authors was Krippendorff’s α = .69. Agreement betwee
 
 ### Supplementary Figure 20: Full-period certainty distributions
 
-![Supplementary Figure 20: Full-period certainty distributions](images/certainty_distribution_low_high_full_period.png)
+[Supplementary Figure 20](images/certainty_distribution_low_high_full_period.png)
 
 **Sample and analysis.** Certainty-annotated minority comments from high- and low-agreement AITA and AITAH posts, across the full discussion period. Posts without eligible annotated minority comments are excluded. The figure compares post-equal certainty distributions and the difference in the proportion of score-4 comments between blaming and defending minorities.
 
