@@ -6,13 +6,13 @@ The paper classifies comments relative to the final verdict on each post. How ea
 
 [<img src="images/reddit_early_lead_agreement.png" alt="Early lead agreement rises rapidly for high-agreement posts and more gradually for low-agreement posts." width="660">](images/reddit_early_lead_agreement.png)
 
-Each point shows the percentage of posts whose leading verdict after the first *k* comments matches the final verdict used by the analysis. Each post that reaches *k* contributes once. The dotted line marks the 50% chance reference. In high-agreement posts, the first comment already matches the final verdict in **86.5%** of cases, rising to **98.7%** after 11 comments. In low-agreement posts, agreement starts at **52.1%** and reaches **83.5%** after 201 comments (1,536 of the 1,839 posts reaching that checkpoint). [Download figure (PDF)](images/reddit_early_lead_agreement.pdf)
+Each point shows the percentage of posts whose leading verdict after the first *k* comments matches the final verdict used by the analysis. Each post that reaches *k* contributes once. The dotted line marks the 50% chance reference. In high-agreement posts, the first comment already matches the final verdict in **86.5%** of cases, rising to **98.7%** after 11 comments. In low-agreement posts, agreement starts at **52.1%** and reaches **83.5%** after 201 comments (1,536 of the 1,839 posts reaching that checkpoint).
 
 ## 4. Position of the last lead change
 
 [<img src="images/reddit_last_lead_change.png" alt="The cumulative proportion of settled posts reaches 99.2% in the first bin for high-agreement posts and 38.0% for low-agreement posts." width="660">](images/reddit_last_lead_change.png)
 
-For each post, we find the last comment position at which the running lead differed from the final verdict, counting a running tie as a disagreement. We divide this position by the total number of verdict comments in the post and plot cumulative shares in 5% bins. Posts whose lead agreed throughout enter at position zero. **99.2%** of high-agreement posts fall in the first bin (below 5% of the sequence), compared with **38.0%** of low-agreement posts. In **24.2%** of low-agreement posts, the last disagreement occurs at or after the halfway point. [Download figure (PDF)](images/reddit_last_lead_change.pdf)
+For each post, we find the last comment position at which the running lead differed from the final verdict, counting a running tie as a disagreement. We divide this position by the total number of verdict comments in the post and plot cumulative shares in 5% bins. Posts whose lead agreed throughout enter at position zero. **99.2%** of high-agreement posts fall in the first bin (below 5% of the sequence), compared with **38.0%** of low-agreement posts. In **24.2%** of low-agreement posts, the last disagreement occurs at or after the halfway point.
 
 ## Sample and tie handling
 
